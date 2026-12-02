@@ -38,15 +38,15 @@ Mathesis aggregates paper targets and existing shared requests in one task pool 
 
 ## Reading and materials
 
-[Paper site](https://papers.trureturing.org/narasimhachar-gour-2015-cooling-map-thermal-operation-refutation/) · [Frozen PDF](paper.pdf) · [Citation](CITATION.cff)
+[Paper site](https://papers.trureturing.org/10.5281-zenodo.24209469-four-level-closure-separation-at-narasimhachar-gour-s-conjecture-1/) · [Frozen PDF](paper.pdf) · [Citation](CITATION.cff)
 
-[中文阅读](https://papers.trureturing.org/narasimhachar-gour-2015-cooling-map-thermal-operation-refutation/narasimhachar-gour-2015-cooling-map-thermal-operation-refutation/zh/) · [Read in English](https://papers.trureturing.org/narasimhachar-gour-2015-cooling-map-thermal-operation-refutation/narasimhachar-gour-2015-cooling-map-thermal-operation-refutation/en/)
+[中文阅读](https://papers.trureturing.org/10.5281-zenodo.24209469-four-level-closure-separation-at-narasimhachar-gour-s-conjecture-1/narasimhachar-gour-2015-cooling-map-thermal-operation-refutation/zh/) · [Read in English](https://papers.trureturing.org/10.5281-zenodo.24209469-four-level-closure-separation-at-narasimhachar-gour-s-conjecture-1/narasimhachar-gour-2015-cooling-map-thermal-operation-refutation/en/)
 
 [Proof contributions · 证明贡献](docs/layer-mathesis/CONTRIBUTE.md) · [Mathesis task pool · 总任务榜](https://mathesis-omega-research.apps.chrono-ai.fun/formalizations?view=list)
 
-[Slides](https://papers.trureturing.org/narasimhachar-gour-2015-cooling-map-thermal-operation-refutation/narasimhachar-gour-2015-cooling-map-thermal-operation-refutation/slides/) ([sources](books/narasimhachar-gour-2015-cooling-map-thermal-operation-refutation/slides/)) · [Videos](https://papers.trureturing.org/narasimhachar-gour-2015-cooling-map-thermal-operation-refutation/narasimhachar-gour-2015-cooling-map-thermal-operation-refutation/films/) ([sources](books/narasimhachar-gour-2015-cooling-map-thermal-operation-refutation/films/))
+[Slides](https://papers.trureturing.org/10.5281-zenodo.24209469-four-level-closure-separation-at-narasimhachar-gour-s-conjecture-1/narasimhachar-gour-2015-cooling-map-thermal-operation-refutation/slides/) ([sources](books/narasimhachar-gour-2015-cooling-map-thermal-operation-refutation/slides/)) · [Videos](https://papers.trureturing.org/10.5281-zenodo.24209469-four-level-closure-separation-at-narasimhachar-gour-s-conjecture-1/narasimhachar-gour-2015-cooling-map-thermal-operation-refutation/films/) ([sources](books/narasimhachar-gour-2015-cooling-map-thermal-operation-refutation/films/))
 
-These are publication routes; available built materials are inventoried in [mathesis-materials.json](https://papers.trureturing.org/narasimhachar-gour-2015-cooling-map-thermal-operation-refutation/mathesis-materials.json).
+These are publication routes; available built materials are inventoried in [mathesis-materials.json](https://papers.trureturing.org/10.5281-zenodo.24209469-four-level-closure-separation-at-narasimhachar-gour-s-conjecture-1/mathesis-materials.json).
 
 ## Book and formalization
 
